@@ -2,7 +2,7 @@ import { Container } from '@/components/Container'
 import { Link } from '@/components/Link'
 import {
   faBook,
-  faGraduationCap,
+  faFlagCheckered,
   faScroll,
 } from '@fortawesome/free-solid-svg-icons'
 import { Resources } from '@/components/resources/Resources'
@@ -24,6 +24,14 @@ const resources = [
     action: 'Read the book',
     icon: faBook,
   },
+  {
+    name: 'Benchmarks',
+    url: 'https://benchmarks.minizinc.org',
+    description:
+      'A collection of MiniZinc models and data sets for benchmarking solvers from the MiniZinc Challenge.',
+    action: 'Browse benchmarks',
+    icon: faFlagCheckered,
+  }
 ]
 
 export function Publications() {
@@ -38,7 +46,7 @@ export function Publications() {
           id="publications-title"
           className="text-3xl font-medium tracking-tight text-gray-900"
         >
-          Publications
+          Publications and Benchmarks
         </h2>
         <p className="my-6">
           We have published a number of papers about the design and
