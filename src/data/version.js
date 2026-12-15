@@ -1,4 +1,5 @@
 const releaseList = [
+  ['2.11.1', '15 December 2026'],
   ['2.11.0', '18 November 2026'],
   ['2.10.1', '31 August 2026'],
   ['2.10.0', '23 July 2026'],
